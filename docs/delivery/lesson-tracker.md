@@ -20,8 +20,8 @@ Các điều kiện phát hành đang mở gồm chính sách quyền ADMIN, li�
 
 | Ngày | Chủ đề / nguồn | Loại | PB / FR / NFR | Phụ thuộc | Nhánh | Trạng thái | Test / PR / Merge | Việc còn mở |
 |---|---|---|---|---|---|---|---|---|
-| 01 | Vì sao Spring ra đời? · [NotebookLM](https://notebook.google.com/notebook/49fdbcc7-2f89-4368-8c35-8d34697b32da) | LAB | PB-12, NFR-07 | — | `lesson/01-vi-sao-spring` | IN_PROGRESS | Dự kiến: Kiểm tra tài liệu, 99 nhánh, liên kết và đồ thị phụ thuộc | — |
-| 02 | Dự án Spring Boot đầu tiên · [NotebookLM](https://notebook.google.com/notebook/98ebb6b2-8c7c-4792-877d-4507f88e4dfd) | PRODUCT | PB-12, NFR-06 | 01 | `lesson/02-khoi-tao-spring-boot` | BLOCKED | Dự kiến: Build và khởi động riêng ba ứng dụng Java | — |
+| 01 | Vì sao Spring ra đời? · [NotebookLM](https://notebook.google.com/notebook/49fdbcc7-2f89-4368-8c35-8d34697b32da) | LAB | PB-12, NFR-07 | — | `lesson/01-vi-sao-spring` | MERGED | PASS local · 99 ngày/nhánh, nguồn, đồ thị phụ thuộc và tài liệu Bài 01; nhánh 4bb4687, merge 7446c61 | — |
+| 02 | Dự án Spring Boot đầu tiên · [NotebookLM](https://notebook.google.com/notebook/98ebb6b2-8c7c-4792-877d-4507f88e4dfd) | PRODUCT | PB-12, NFR-06 | 01 | `lesson/02-khoi-tao-spring-boot` | READY | Dự kiến: Build và khởi động riêng ba ứng dụng Java | — |
 | 03 | IoC container và Bean · [NotebookLM](https://notebook.google.com/notebook/21794ba5-5603-49c1-ad6a-9b8d33b67318) | PRODUCT | PB-12, NFR-06 | 02 | `lesson/03-ioc-bean` | BLOCKED | Dự kiến: Kiểm thử bean trong context Identity | — |
 | 04 | Dependency Injection · [NotebookLM](https://notebook.google.com/notebook/de2bb791-434e-4118-ba9c-57b65af8a15f) | LAB | PB-12, NFR-07 | 03 | `lesson/04-dependency-injection` | BLOCKED | Dự kiến: Kiểm thử độc lập theo chủ đề lab | — |
 | 05 | Component Scan · [NotebookLM](https://notebook.google.com/notebook/09ef1ef3-fd8e-473f-94a3-2114fa95988e) | LAB | PB-12, NFR-07 | 02 | `lesson/05-component-scan` | BLOCKED | Dự kiến: Kiểm thử độc lập theo chủ đề lab | — |
