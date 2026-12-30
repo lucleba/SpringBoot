@@ -3,3 +3,9 @@ spring:
     name: web-bff
 server:
   port: 8080
+login:
+  upstream:
+    identity-origin: http://localhost:9000
+    sample-origin: http://localhost:8081
+    connect-timeout: 2s
+    read-timeout: 5s
