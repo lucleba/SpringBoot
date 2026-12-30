@@ -1,9 +1,25 @@
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
 target/
 node_modules/
 dist/
+
+# Other files and folders
+.settings/
 .idea/
 *.iml
 .env
 .env.*
 !.env.example
 *.log
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files such as .project and .classpath remain tracked.
