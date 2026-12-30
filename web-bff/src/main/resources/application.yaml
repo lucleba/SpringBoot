@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: web-bff
+server:
+  port: 8080
