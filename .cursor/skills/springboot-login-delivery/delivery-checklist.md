@@ -18,6 +18,6 @@ Dùng `READY`, `IN_PROGRESS`, `BLOCKED`, `SOURCE_MISSING`, `MERGED`. Ghi blocker
 
 ## Merge và tiếp tục
 
-- Mở PR nhắm `master` khi remote và quyền đã có. Chờ kiểm tra bắt buộc và tôn trọng bảo vệ nhánh. Với repo local, xác minh `master` và nhánh bài ở trạng thái phù hợp, dùng merge không fast-forward để giữ dấu vết từng bài. Nếu xung đột, giải quyết trong phạm vi bài, chạy lại test và bảo toàn thay đổi khác.
-- Sau merge, kiểm tra ancestry của nhánh, commit merge và các kiểm tra cần thiết trên `master`. Ghi kết quả vào tracker. Khi cập nhật tracker phát sinh sau merge, giữ commit theo dõi riêng hoặc dùng cơ chế ghi log dự án đã chọn. Giữ nhánh ngày để truy xuất lịch sử.
+- Push nhánh bài lên remote và tạo pull request nhắm `master` cho từng bài, kể cả lab và ghi chú thiếu nguồn. Chờ kiểm tra bắt buộc, xử lý xung đột ngay trên nhánh bài và chạy lại test. Chỉ merge bằng pull request sau khi các điều kiện của nhánh đích đạt. Nếu chưa có remote hoặc quyền tạo PR, giữ nhánh ở trạng thái chờ và ghi rõ blocker trong tracker. Không merge local hoặc push commit trực tiếp lên `master`.
+- Sau khi merge PR, kiểm tra ancestry của nhánh và commit merge trên `master`. Ghi URL/ID PR, kết quả test và commit merge vào tracker. Cập nhật tracker sau merge bằng một PR riêng hoặc ghi trực tiếp trạng thái trong nhánh bài nếu quy trình tự động hỗ trợ. Giữ nhánh ngày để truy xuất lịch sử.
 - Khi tiếp tục sau gián đoạn, đọc tracker và kiểm tra lại HEAD/nhánh/merge thực tế trước khi chọn ngày. Nếu phát hiện ghi `MERGED` nhưng commit chưa vào `master`, sửa bản ghi và làm rõ trạng thái trước khi tiếp tục.

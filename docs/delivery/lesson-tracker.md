@@ -2,7 +2,7 @@
 
 Bảng dùng [danh sách 99 ngày](../../notebooklm-99-ngay-springboot.md) và đối chiếu tiêu đề đã biết với tài liệu gốc tại `D:/SpringBoot`. Các dòng chờ đối chiếu vẫn giữ số ngày và liên kết. Tên nhánh ở các dòng này là tạm thời.
 
-`READY` đủ phụ thuộc · `IN_PROGRESS` đang làm · `BLOCKED` còn phụ thuộc hoặc điều kiện nghiệm thu · `SOURCE_MISSING` thiếu nguồn · `MERGED` đã kiểm thử và vào `master`. Repository hiện chỉ có Git local.
+`READY` đủ phụ thuộc · `IN_PROGRESS` đang làm · `BLOCKED` còn phụ thuộc hoặc điều kiện nghiệm thu · `SOURCE_MISSING` thiếu nguồn · `MERGED` đã kiểm thử và vào `master`. Các bài tiếp theo phải qua pull request nhắm `master` và merge từ pull request. Các bản ghi merge local trước khi áp dụng quy tắc này được giữ nguyên theo lịch sử Git.
 
 ## Mốc theo phụ thuộc
 
