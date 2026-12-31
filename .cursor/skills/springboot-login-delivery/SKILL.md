@@ -24,7 +24,7 @@ Tạo `docs/delivery/lesson-tracker.md` với 99 hàng, theo [mẫu và quy trì
 1. Chọn ngày sẵn sàng có phụ thuộc đã merge. Đối chiếu tracker với `git branch --list`, lịch sử merge và test. Nếu nhánh đã tồn tại, tiếp tục từ trạng thái thật; tránh gửi lại hoặc merge lại kết quả đã có.
 2. Tạo nhánh từ `master` theo mẫu `lesson/NN-chu-de`. Ghi tài liệu kiểm chứng, viết lát cắt nhỏ đi qua các module cần thiết và thêm test cho tiêu chí nghiệm thu. Dùng nguồn bài học liên quan và tài liệu dự án. Bài lab phải độc lập với dependency và khởi động production.
 3. Dùng Spring Security cho xác thực, phân quyền, CSRF và tích hợp OAuth/OIDC. Giữ token phía server theo kiến trúc BFF, dùng TLS/cookie phù hợp với production. Đăng ký và reset kiểm thử phản hồi đồng nhất, mã một lần/hết hạn, thu hồi theo chính sách và các trường hợp đồng thời. Kiểm thử audience, issuer, hết hạn và quyền ở microservice. Giữ mật khẩu, mã, token và secrets ngoài log và repository.
-4. Chạy test đúng cấp độ, xem diff và chỉ stage file thuộc bài. Giữ thông tin commit/merge, so khớp kết quả với tracker và xác nhận trạng thái `master`. Áp dụng [quy trình merge](delivery-checklist.md). Tiếp tục bài độc lập kế tiếp cho đến khi đạt mốc hoặc mọi việc còn lại đều bị chặn.
+4. Chạy test đúng cấp độ, xem diff và chỉ stage file thuộc bài. Push nhánh bài lên remote, tạo pull request nhắm `master`, chờ các kiểm tra bắt buộc và merge từ pull request. Ghi URL/ID pull request cùng commit merge, so khớp tracker với `master` sau merge. Áp dụng [quy trình merge](delivery-checklist.md). Tiếp tục bài độc lập kế tiếp cho đến khi đạt mốc hoặc mọi việc còn lại đều bị chặn.
 
 ## 4. Báo cáo và nghiệm thu
 
