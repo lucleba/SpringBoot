@@ -5,3 +5,11 @@ server:
         secure: true
         http-only: true
         same-site: lax
+spring:
+  datasource:
+    url: ${IDENTITY_JDBC_URL}
+    username: ${IDENTITY_DB_USER}
+    password: ${IDENTITY_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate

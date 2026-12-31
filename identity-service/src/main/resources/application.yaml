@@ -1,5 +1,7 @@
 spring:
   application:
     name: identity-service
+  jpa:
+    open-in-view: false
 server:
   port: 9000
