@@ -1,8 +1,14 @@
 package vn.springboot.login.identity.account;
 
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 import java.util.Locale;
 
-record RegistrationRequest(String email, String username, String password) {
+record RegistrationRequest(
+        @NotBlank @Email @Size(max = 254) String email,
+        @NotBlank @Size(max = 64) String username,
+        @NotBlank String password) {
     RegistrationRequest {
         email = normalize(email);
         username = normalize(username);
