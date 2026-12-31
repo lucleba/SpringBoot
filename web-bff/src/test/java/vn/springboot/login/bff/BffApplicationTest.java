@@ -27,6 +27,7 @@ class BffApplicationTest {
             assertThat(response.statusCode()).isEqualTo(200);
             assertThat(response.headers().firstValue("content-type")).hasValueSatisfying(
                     contentType -> assertThat(contentType).startsWith("application/json"));
+            assertThat(response.headers().firstValue("cache-control")).hasValue("no-store");
             assertThat(response.body()).isEqualTo("{\"status\":\"UP\"}");
         }
     }
